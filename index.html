@@ -372,8 +372,8 @@
     .stage-img-wrap {
       background: #f6f2eb;
       border-radius: 18px;
-      padding: 12px;
-      height: 290px;
+      padding: 42px 12px 12px;
+      height: 295px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -381,7 +381,9 @@
       overflow: hidden;
     }
     .stage-img-wrap img {
-      max-height: 262px;
+      position: relative;
+      z-index: 1;
+      max-height: 236px;
       max-width: 100%;
       object-fit: contain;
       border-radius: 10px;
@@ -391,14 +393,17 @@
     .stage-tag {
       position: absolute;
       top: 10px; left: 10px;
+      z-index: 10;
+      pointer-events: none;
       background: var(--brand-espresso);
       color: #fde68a;
       font-size: 0.68rem;
       font-weight: 800;
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 999px;
       text-transform: uppercase;
       letter-spacing: 0.6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
     }
     .stage-info h3 {
       font-size: 1.32rem;
@@ -670,8 +675,8 @@
     .card-media {
       position: relative;
       background: linear-gradient(180deg, #f7f3ec 0%, #efe8db 100%);
-      height: 295px;
-      padding: 14px;
+      height: 300px;
+      padding: 44px 14px 14px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -679,7 +684,9 @@
       cursor: pointer;
     }
     .card-media img {
-      max-height: 268px;
+      position: relative;
+      z-index: 1;
+      max-height: 238px;
       max-width: 100%;
       object-fit: contain;
       border-radius: 10px;
@@ -692,6 +699,7 @@
       top: 12px;
       left: 12px;
       right: 12px;
+      z-index: 10;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
@@ -732,6 +740,7 @@
       bottom: 10px;
       left: 50%;
       transform: translateX(-50%);
+      z-index: 10;
       background: rgba(255,255,255,0.94);
       border: 1px solid var(--border-warm);
       border-radius: 999px;
